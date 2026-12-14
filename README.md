@@ -47,4 +47,3 @@ Package gốc `hn.hust.library.transfer`:
    - Chuyển sang **Thủ thư: Trần Thị C** để tra cứu chuỗi luân chuyển theo `GT.0123-01` / MSSV, đối soát ảnh hiện trạng và chỉnh sửa quy tắc (`max_transfer_count`, `timeout_minutes`).
 5. **Phòng thí nghiệm Mô phỏng (Tab *Thông báo & Lab*):**
    - Thử bật lỗi CSDL lõi (`503` – TC11 / NFR2), lỗi kênh Push (`Retry Outbox` – TC12), tua nhanh `+25 giờ` (TC08), khóa thẻ SV B đột xuất (TC06) và đặt lại dữ liệu mẫu bất kỳ lúc nào.
-# TQBBookTransferDemo
